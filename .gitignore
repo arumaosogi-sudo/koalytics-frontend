@@ -1,0 +1,12 @@
+node_modules/
+dist/
+build/
+target/
+.env
+.env.local
+*-key.json
+service-account-key.json
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
